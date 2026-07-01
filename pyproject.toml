@@ -1,0 +1,20 @@
+[build-system]
+requires = ["flit_core>=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+authors = [{name = "Bianca Ferreira"}, {name = "Katja Moeller"}]
+name = "kinematica"
+dynamic = ["version"]
+description = "Projectile motion with optional quadratic air drag (RK4)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["physics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+]
+
+[tool.flit.module]
+name = "kinematica"
